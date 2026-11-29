@@ -1,0 +1,7 @@
+# PeopleSoft Security Audit - Portfolio Examples
+# Recommended Python version: 3.11
+#
+# Demonstration scripts use the Python standard library.
+# pytest is required for automated regression testing.
+
+pytest>=8.0,<10.0
